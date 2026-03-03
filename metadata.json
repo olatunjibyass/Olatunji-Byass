@@ -1,0 +1,5 @@
+{
+  "name": "Capital Wildlife Control",
+  "description": "Professional wildlife and pest control services in Gatineau and Ottawa. 24/7 emergency service for residential and commercial customers.",
+  "requestFramePermissions": ["geolocation"]
+}
